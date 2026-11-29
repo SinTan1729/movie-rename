@@ -7,7 +7,6 @@ edition = "2024"
 description = "A simple tool to rename movies, written in Rust."
 documentation = "https://docs.rs/movie-rename"
 readme = "README.md"
-homepage = "https://github.com/SinTan1729/movie-rename"
 repository = "https://github.com/SinTan1729/movie-rename"
 license = "GPL-3.0"
 keywords = ["media", "movie", "rename", "tmdb"]
